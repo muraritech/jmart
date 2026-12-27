@@ -1,4 +1,4 @@
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
-dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+pluginManagement { repositories { google(); maven { url 'https://repo1.maven.org/maven2/' } } }
+dependencyResolutionManagement { repositories { google(); maven { url 'https://repo1.maven.org/maven2/' } } }
 rootProject.name = "AiSURA"
 include ':app'
